@@ -1,6 +1,6 @@
 # Olawale Tijani — Portfolio
 
-A responsive React and TypeScript portfolio featuring OneClassroom, Joblytics, AI-Fitness Recommendation, and DriveTruAgent. Project cards open into detailed engineering case studies with screenshot galleries or architecture diagrams.
+A responsive React and TypeScript portfolio featuring OneClassroom, Timelly, Joblytics, AI-Fitness Recommendation, and DriveTruAgent. Project cards open into detailed engineering case studies with screenshot galleries or architecture diagrams.
 
 ## Local development
 
