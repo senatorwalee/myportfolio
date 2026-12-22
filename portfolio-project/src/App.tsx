@@ -6,6 +6,9 @@ import oneClassroomFeatures from './assets/oneclassroompics/oneclassroom-feature
 import oneClassroomHowItWorks from './assets/oneclassroompics/oneclassroom-how-it-works.png'
 import oneClassroomAppStore from './assets/oneclassroompics/oneclassroom-app-store.png'
 import oneClassroomGooglePlay from './assets/oneclassroompics/oneclassroom-google-play.png'
+import timellyCover from './assets/timellypics/timelly-cover.webp'
+import timellyPlanReviewClash from './assets/timellypics/timelly-plan-review-clash.webp'
+import timellyUndoDaysPrivate from './assets/timellypics/timelly-undo-days-private.webp'
 import joblyticsProviders from './assets/joblyticspics/joblytics-providers.png'
 import joblyticsSchedule from './assets/joblyticspics/joblytics-schedule.png'
 import joblyticsProviderDetail from './assets/joblyticspics/joblytics-provider-detail.png'
@@ -27,6 +30,7 @@ const navigation = [
 
 const projectCategories: Record<string, string> = {
   OneClassroom: 'Social platform · Web & mobile',
+  Timelly: 'On-device AI · iPhone app',
   Joblytics: 'Operations platform · SaaS',
   'AI-Fitness Recommendation': 'Applied AI · Microservices',
   DriveTruAgent: 'Conversational AI · Real-time voice',
@@ -42,6 +46,12 @@ const oneClassroomGallery = [
   { src: oneClassroomGooglePlay, alt: 'OneClassroom Google Play Store listing page' },
 ]
 
+const timellyGallery = [
+  { src: timellyCover, alt: 'Timelly cover reading “Say it. It’s planned.” above four iPhones showing the review step, the day’s plan, a clash with free times, and the month view' },
+  { src: timellyPlanReviewClash, alt: 'Three Timelly screens: a day planned from one message, the review step before saving, and a clash caught with free times suggested' },
+  { src: timellyUndoDaysPrivate, alt: 'Three Timelly screens: undoing saved items, a month view with events and to-dos, and the private on-device assistant in dark mode' },
+]
+
 const joblyticsGallery = [
   { src: joblyticsProviders, alt: 'Joblytics providers dashboard with active service providers and a coverage map' },
   { src: joblyticsSchedule, alt: 'Joblytics service schedule with upcoming visits and recurring service patterns' },
@@ -50,6 +60,7 @@ const joblyticsGallery = [
 
 const projectGalleries: Record<string, GalleryImage[]> = {
   OneClassroom: oneClassroomGallery,
+  Timelly: timellyGallery,
   Joblytics: joblyticsGallery,
   DriveTruAgent: [
     { src: driveTruOrdering, alt: 'DriveTruAgent ordering screen showing a conversation about large fries, a priced order receipt, and allowed and rejected backend actions' },
