@@ -47,7 +47,7 @@ const oneClassroomGallery = [
 ]
 
 const timellyGallery = [
-  { src: timellyCover, alt: 'Timelly cover reading “Say it. It’s planned.” between iPhones showing the planner' },
+  { src: timellyCover, alt: 'Timelly cover reading “Say it. It’s planned.” above four iPhones showing the review step, the day’s plan, a clash with free times, and the month view' },
   { src: timellyPlanReviewClash, alt: 'Three Timelly screens: a day planned from one message, the review step before saving, and a clash caught with free times suggested' },
   { src: timellyUndoDaysPrivate, alt: 'Three Timelly screens: undoing saved items, a month view with events and to-dos, and the private on-device assistant in dark mode' },
 ]
